@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Android / Gradle
+**/build/
+**/.gradle/
+**/.kotlin/
+local.properties
+
+# Android Studio / IntelliJ local state
+**/.idea/
+
+# Keep Gradle wrapper files
+!**/gradle/wrapper/gradle-wrapper.jar
+!**/gradle/wrapper/gradle-wrapper.properties
+
+# Xcode local state
+**/xcuserdata/
+**/*.xcuserstate
+**/DerivedData/
+
+# Swift Package Manager
+**/.build/
+**/.swiftpm/
+
+# Logs
+*.log
